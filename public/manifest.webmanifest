@@ -1,0 +1,11 @@
+{
+  "name": "متابعة الأعمال",
+  "short_name": "الأعمال",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e8ebec",
+  "theme_color": "#1c2428",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
