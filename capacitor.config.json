@@ -1,0 +1,6 @@
+{
+  "appId": "com.workstracker.app",
+  "appName": "متابعة الأعمال",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}

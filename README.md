@@ -24,6 +24,11 @@
 أو من GitHub: Actions ← Build Windows exe ← Run workflow، ثم نزّل الملف من Artifacts.
 البرنامج يشغّل الواجهة المضمّنة على `127.0.0.1:47831` ويفتحها في نافذة Edge/Chrome، وتُحفظ بياناته في `%LOCALAPPDATA%\WorksTracker`.
 
+## نسخة أندرويد (APK)
+- **الأسهل والأفضل للطباعة:** افتح رابط الموقع (GitHub Pages) في Chrome على الهاتف ثم القائمة ⋮ ← «تثبيت التطبيق». يعمل كتطبيق ويفتح دون إنترنت، وطباعة النماذج تعمل (احفظها PDF).
+- **ملف APK:** من GitHub: Actions ← Build Android APK ← Run workflow، ثم نزّل `WorksTracker-apk` من Artifacts. هذا APK تجريبي (debug)؛ فعّل «التثبيت من مصادر غير معروفة» لتثبيته.
+- ملاحظة: أمر الطباعة (طلبات العمل والتقارير) لا يعمل داخل APK لأن WebView لا يدعمه، استخدم التطبيق المثبّت من Chrome لذلك.
+
 ## التشغيل محلياً
 ```bash
 npm install

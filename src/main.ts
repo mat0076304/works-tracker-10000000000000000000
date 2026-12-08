@@ -698,3 +698,8 @@ async function restore(file: File): Promise<void> {
 }
 
 void boot();
+
+// تثبيت كتطبيق وفتحه دون إنترنت (يعمل على https أو localhost فقط)
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
