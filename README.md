@@ -17,6 +17,13 @@
 - تقارير PDF (غير المنجز / المنجز / الكامل)، تصدير CSV، نسخة JSON واسترجاعها.
 - قابل للتثبيت كتطبيق (PWA) من Edge أو Chrome بدل ملف الـ exe القديم.
 
+## نسخة ويندوز (exe)
+```bash
+./desktop/build.sh      # يُنتج WorksTracker.exe (يتطلب Node وGo)
+```
+أو من GitHub: Actions ← Build Windows exe ← Run workflow، ثم نزّل الملف من Artifacts.
+البرنامج يشغّل الواجهة المضمّنة على `127.0.0.1:47831` ويفتحها في نافذة Edge/Chrome، وتُحفظ بياناته في `%LOCALAPPDATA%\WorksTracker`.
+
 ## التشغيل محلياً
 ```bash
 npm install
